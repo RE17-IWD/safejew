@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T21:01:34.633Z",
+  "generatedAt": "2026-12-01T03:20:48.471Z",
   "queries": [
     "antisemitism \"Los Angeles\" when:90d",
     "antisemitic incident Los Angeles when:180d",
@@ -17,7 +17,7 @@
       "title": "Los Angeles Rams receiver Puka Nacua suspended 3 games by NFL for conduct violations amid antisemitism, assault allegations",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOODFqbUxKS0RFclI3bHNaUEdfQnVpbXNLaW1jTW9mY0hyZXJibVJaWkhnUXIyelJiNFBsb1lSQVM0ZkVMZDZaREY3LUd3UDhoVjBVNDR2Yk9FSFRBSklMeWhDbl85RHNsVWV0ei0xZk9JQ3d2bE5DeHBRVnVOMHNaMEliaWQ4QzlFeWRRTlBKXzRvdEVOaE1JSURsVldkTGpkZGxGc3BKZEVIcFJGbG9nOW9OMG5KZTM0YU41Y19ObEJ1VDc4VFFDZDVORmxrdmN4QjdYcXFwbkYtSTM0XzlCedIB5gFBVV95cUxQSWl3WFJDam03M3dqSF9ZUmoyR0NKaE1iOFFoMkl3czY0bVlnSEJ5MmVZVFJWdGVwcVd1R1c1UHhfM0pYV2NkZ20wWVFiX2FVVjlMOW9aamV1UVpXMFBkN3gwWWRjYUxqcG5hVTV5eFFfbHVVa0xYU082SlViWnY4QjdQUmozVGVDLUgtbVlHazYtY1pXVDBIb0N3ZXhBSzBaWVNRYmxlMWxCNW02eTZOU3NGLXBEUFRLMnRETVpnTi1nLUxDa05Jal9TMnprNWJiTjQ4NmZwMmxCdnBsN012ZGM4SjVjUQ?oc=5",
       "source": "ABC7 Los Angeles",
-      "date": "2026-11-19T08:00:00.000Z"
+      "date": "2026-11-20T08:00:00.000Z"
     },
     {
       "title": "Hate Crimes Targeting Jews, LGBTQ People Surge In Parts Of Los Angeles: LAPD Report",
@@ -54,6 +54,12 @@
       "lat": 34.0689,
       "lng": -118.4452,
       "place": "UCLA"
+    },
+    {
+      "title": "Pro-Israel Advocate Assaulted by Failed Congressional Candidate After Los Angeles Podcast Debate",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbDQ0cXpFdjJoZEYxa19ITk9mX2Y1NmxYTjg4OGFTdmhBOUp5N1M2ZDNtYUxkYWFsbjIxSXZBcXpEX29aZXdzZDI4Z3V0bnBPRkhKQWlPS0w5eVU0dHVpcVhxQW5TdDdRaFBQTzMtYTk1TW01cDRJaV9nT2lFY2Z1UTNYeU1qdDZXOFliSDZUdENkb3FLOEZBbEpiYUZDTWdqNEp0ZjMzWlRpRE1BWUNybDg3VmtSVk5Ld2kxN2NHWGFLLU9MaXdFdUJOSXRjTlFCQnVJ?oc=5",
+      "source": "Combat Antisemitism Movement",
+      "date": "2026-08-12T07:00:00.000Z"
     },
     {
       "title": "Teenagers rally to fund Pasadena mural vandalized with anti-semitic graffiti",
@@ -152,15 +158,15 @@
       "date": "2026-05-19T07:00:00.000Z"
     },
     {
-      "title": "California man faces 10 years in prison for allegedly assaulting Jewish man in Los Angeles in 2024",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNXltcXh5d25KbUFRNUZldlZmUHdyTHF2YWY3a2lwUkhFaUpkZ1JqaG9fdGRNNTlSUUtURi1PNDVxb1Awc0w4Z19pS1pkS1kxaEEyQ0JhclgwYkZJZE15dWtFT09DQmNTU1d6QU9hSXhyQnVlc1pKZHB3X0Qzdjc0TzRLWm1YZi1LNFZfZV9wcmFxSnJPejBya3ZrZzZBWGtXUVIzZFlHVGllbVo0ajgxVUdMS0hjb2c?oc=5",
-      "source": "JNS",
-      "date": "2026-05-18T07:00:00.000Z"
-    },
-    {
       "title": "28-year-old arrested, charged with hate crime for alleged assault of Jewish man near L.A. synagogue",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSWt6MzlHVUEzaGo3clVreVdXWENRWmM1QXBiYmRMYVJqVzZwbE5kT3VBaGtoV1prdjNmV0hIS3dEX0RybVM5dFc3TlVGQ3BTY2Z1ZVVpMnZncTFQMWd6cDY1d0M4WUpNaEdkNXFRVU5jdTdvUW5tc3ZLYWM3MEJCaWw1SGZ2UHU0aTRBQ0UzTW56dm1NancyM00yRWtaUXgwTkZOWExpMzQzZXc4ajc5cE5nVWpRR0XSAbwBQVVfeXFMT2FnazEzd0tWbGVLMG9qQ3cwSE1DeFhaeFFOb04yWDFLd3B1eEtoN1VpS083QS1HWnEySFJfSGdLV05BWElhVjBjN1I3dUJ5c3BPcmZPQkxNVjNYRHRab0ZWOTEzNWl4ZmJ0MXEtQnBDWk1mclZIa0d6Wm1uY3ZkUjlnZkVvbzJuZTRWZ19sNDcwY2dOS2g3UktzODRQOWwxNjY3VWVINllKaktQWHpkanVab2VBNWl3M3VTT1c?oc=5",
       "source": "KTLA",
+      "date": "2026-05-18T07:00:00.000Z"
+    },
+    {
+      "title": "California man faces 10 years in prison for allegedly assaulting Jewish man in Los Angeles in 2024",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNXltcXh5d25KbUFRNUZldlZmUHdyTHF2YWY3a2lwUkhFaUpkZ1JqaG9fdGRNNTlSUUtURi1PNDVxb1Awc0w4Z19pS1pkS1kxaEEyQ0JhclgwYkZJZE15dWtFT09DQmNTU1d6QU9hSXhyQnVlc1pKZHB3X0Qzdjc0TzRLWm1YZi1LNFZfZV9wcmFxSnJPejBya3ZrZzZBWGtXUVIzZFlHVGllbVo0ajgxVUdMS0hjb2c?oc=5",
+      "source": "JNS",
       "date": "2026-05-18T07:00:00.000Z"
     },
     {
