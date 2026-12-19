@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:56:03.479Z",
+  "generatedAt": "2026-12-19T17:23:53.040Z",
   "queries": [
     "antisemitism \"Los Angeles\" when:90d",
     "antisemitic incident Los Angeles when:180d",
@@ -32,7 +32,7 @@
       "title": "Los Angeles district attorney charges California man with hate crime, among 23 counts, for alleged threats to kill Jews",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLW9sZVdfQ2pwd2Y3YzY1WjlyMkxEd0dZYmlpbjVFVWdyY1BROVUxRWpZSDF6b3ZWeUJFbU1tQnNrMFhjc0lDN21tWmZ1UnNqd0RTdFlpY0QtMFA4Wml0Mi1jQTRVSzBVOGhBaHhPQW5UdmFrOXN1NndkOUt5RWE4N2tMc2FXRlBIYVcxaGZ5dmRrT2hneThkcU5Ld1VaX0lXS1c4M0NQNG1IVmFoWEFSQzlHTnlvZTlxM3lPa3Y0Rm1YcW9ISk5ld0RBQzZrcHhPVnozRDdHQ1E3VGVRQnFkQ21fNUNTUQ?oc=5",
       "source": "JNS",
-      "date": "2026-12-09T19:43:55.000Z"
+      "date": "2026-12-09T08:00:00.000Z"
     },
     {
       "title": "Los Angeles Rams receiver Puka Nacua suspended 3 games by NFL for conduct violations amid antisemitism, assault allegations",
@@ -66,6 +66,12 @@
       "lat": 34.1063,
       "lng": -118.2942,
       "place": "Los Feliz"
+    },
+    {
+      "title": "Los Angeles man allegedly planned “mass incident” at Jewish preschool, had Molotov cocktail materials",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOMTd2VEhxdThBNllveGJCVWtVQ2JYWDZoUnBCSi1aZkJYTHg5RFZoZ25ORnBmNnlFdGIxT3ByUHo3VFF0M2hRQlFiZGExZjVyQnhkcU9hVUFNeVZTaG0yYmRlOUxNazQ3WG5XQkc2cGZIZXNJQ19fUmJnWkxqclNjVVhYMHN5RWJQNWFNbWdnM1ZHcDhRUUdHXzV4RFdGQ0JWU2dyQjVMMnBtNUpuQ0VSbmpaTlM4eU1lRlpCT21MbHFQTTBEaDZqUVpucFI1UWNDLVhVcVdXUDluNThqNy1BT0R6eDJacUhEdmZWN05FWUF4V1BaaGpTRGxyMmgxT3JKVl9zSEZ4RkZlNzYyMW9fVUp6UUhiTlXSAZwCQVVfeXFMT3ZXOWJsMXNoeExPRnJ6ZkZIMHlPaUtndE1hSVBTRllXSDlsQjlETGNhM2otSnZ5NFVYSlNId0lRYTUtVEU0Z29TX2dPU3dlVjEyc1cxSjNYNmN3cjAtYzJVQm8xNEF0eEpRYm5sd180aFNPNkdWWl9pUkNjMnlDcnZPUmo2a2ZVdHRrcVVPRnI0M2poc2JzMFNKLTMzd05GSDlEaXF5U0p2cmRXMjdBQzNTVkJjcGNQX2ZTOFlWMVhyNm9XaVNQSUsyWHVWQks3UVgweXgwdENvc3FFOW5UZXBlSi1qcEI4NWl1eDB2b1RkSDBDcGc4am5oeTBDMzR1SGxScXBsaEttbUkyZVZWbDdBUF9SS0hJRVZqdTk?oc=5",
+      "source": "Cleveland Jewish News",
+      "date": "2026-10-17T07:00:00.000Z"
     },
     {
       "title": "Law professors denounce UCLA chancellor, who attacked 9/11 symposium for promoting “terrorism” and “antisemitism”",
@@ -173,15 +179,15 @@
       "date": "2026-05-19T07:00:00.000Z"
     },
     {
-      "title": "28-year-old arrested, charged with hate crime for alleged assault of Jewish man near L.A. synagogue",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSWt6MzlHVUEzaGo3clVreVdXWENRWmM1QXBiYmRMYVJqVzZwbE5kT3VBaGtoV1prdjNmV0hIS3dEX0RybVM5dFc3TlVGQ3BTY2Z1ZVVpMnZncTFQMWd6cDY1d0M4WUpNaEdkNXFRVU5jdTdvUW5tc3ZLYWM3MEJCaWw1SGZ2UHU0aTRBQ0UzTW56dm1NancyM00yRWtaUXgwTkZOWExpMzQzZXc4ajc5cE5nVWpRR0XSAbwBQVVfeXFMT2FnazEzd0tWbGVLMG9qQ3cwSE1DeFhaeFFOb04yWDFLd3B1eEtoN1VpS083QS1HWnEySFJfSGdLV05BWElhVjBjN1I3dUJ5c3BPcmZPQkxNVjNYRHRab0ZWOTEzNWl4ZmJ0MXEtQnBDWk1mclZIa0d6Wm1uY3ZkUjlnZkVvbzJuZTRWZ19sNDcwY2dOS2g3UktzODRQOWwxNjY3VWVINllKaktQWHpkanVab2VBNWl3M3VTT1c?oc=5",
-      "source": "KTLA",
-      "date": "2026-05-18T07:00:00.000Z"
-    },
-    {
       "title": "Carlsbad man charged with hate crime for alleged assault on Jewish man in Los Angeles",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU0hiZEhXdDZTMS1uMkF4VDIzbm1oSVhfYllCT0gzc0RYN3N0Q29ma2xMRmdYNDlQUFV6cnY2SHhKOVhFX0x0b19PcHVpNTFNQzQtMTliMC1naTVCbll5QmJndlZ3VFg5dVBWRk1jcDJTVzNVdzRVdElYYlh4ZEs3MGgwTlBiN2FsUzU2cGZHV2RldU1QYmREVHhQczNGRExwUkZxcEFySXJTV1ptaDViTTBlWkFBT2VtM2dPblB6MVZMQQ?oc=5",
       "source": "10News.com",
+      "date": "2026-05-18T07:00:00.000Z"
+    },
+    {
+      "title": "28-year-old arrested, charged with hate crime for alleged assault of Jewish man near L.A. synagogue",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSWt6MzlHVUEzaGo3clVreVdXWENRWmM1QXBiYmRMYVJqVzZwbE5kT3VBaGtoV1prdjNmV0hIS3dEX0RybVM5dFc3TlVGQ3BTY2Z1ZVVpMnZncTFQMWd6cDY1d0M4WUpNaEdkNXFRVU5jdTdvUW5tc3ZLYWM3MEJCaWw1SGZ2UHU0aTRBQ0UzTW56dm1NancyM00yRWtaUXgwTkZOWExpMzQzZXc4ajc5cE5nVWpRR0XSAbwBQVVfeXFMT2FnazEzd0tWbGVLMG9qQ3cwSE1DeFhaeFFOb04yWDFLd3B1eEtoN1VpS083QS1HWnEySFJfSGdLV05BWElhVjBjN1I3dUJ5c3BPcmZPQkxNVjNYRHRab0ZWOTEzNWl4ZmJ0MXEtQnBDWk1mclZIa0d6Wm1uY3ZkUjlnZkVvbzJuZTRWZ19sNDcwY2dOS2g3UktzODRQOWwxNjY3VWVINllKaktQWHpkanVab2VBNWl3M3VTT1c?oc=5",
+      "source": "KTLA",
       "date": "2026-05-18T07:00:00.000Z"
     },
     {
@@ -189,6 +195,12 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNXltcXh5d25KbUFRNUZldlZmUHdyTHF2YWY3a2lwUkhFaUpkZ1JqaG9fdGRNNTlSUUtURi1PNDVxb1Awc0w4Z19pS1pkS1kxaEEyQ0JhclgwYkZJZE15dWtFT09DQmNTU1d6QU9hSXhyQnVlc1pKZHB3X0Qzdjc0TzRLWm1YZi1LNFZfZV9wcmFxSnJPejBya3ZrZzZBWGtXUVIzZFlHVGllbVo0ajgxVUdMS0hjb2c?oc=5",
       "source": "JNS",
       "date": "2026-05-18T07:00:00.000Z"
+    },
+    {
+      "title": "Feds say they thwarted alleged terror plot targeting L.A. Jewish institution",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaFBTVnpIc0dMbUhkNDBEbDZJTV9CLWJYR3lzdWV0T0gzTkJ4djRCQko3VVd2bG1yT1F4WktwWG9teWlBdnU1Rko4ZnNjcFFlQTRkSnp2VlVWSlBlQ0ZDbzZvVk42bGpvQ1NXaVZ0dUFWVnd0aFRDT0Z4Y0dMSG1wb0dnM08wVE1RbWNrUWlBRmxSQjA?oc=5",
+      "source": "Los Angeles Times",
+      "date": "2026-05-17T07:00:00.000Z"
     },
     {
       "title": "L.A. Jewish institution among targets of foiled terrorist attack, U.S. officials say",
