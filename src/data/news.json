@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:23:53.040Z",
+  "generatedAt": "2026-12-20T17:33:17.423Z",
   "queries": [
     "antisemitism \"Los Angeles\" when:90d",
     "antisemitic incident Los Angeles when:180d",
@@ -26,7 +26,7 @@
       "title": "Los Angeles Man Who Owns 18,000 Rounds of Ammunition Charged for Threatening to Kill Jews",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN1A0elgtUjlIdTJQM08waFJPVHVqUGJBZU94Q01aMUplX0dXbVBwS1pURWp1dkcxQkMwS0tCQjFuanpUT3lvZGZ2QnJrVGlCTWQ4cWw3MlVoc1JoTnpwaDd5WHRIRDBIT21PTWNsNE11cm9RRnNtSVozUXY0RnNhTzZha2ppN2dUOVpHV1dVT0hnUjVmTjh1bFE1ckROTEh0WlJlSkJUYm5meks5WmhmVmt1S0ZJdFFz?oc=5",
       "source": "Algemeiner.com",
-      "date": "2026-12-11T19:26:00.000Z"
+      "date": "2026-12-11T08:00:00.000Z"
     },
     {
       "title": "Los Angeles district attorney charges California man with hate crime, among 23 counts, for alleged threats to kill Jews",
@@ -179,12 +179,6 @@
       "date": "2026-05-19T07:00:00.000Z"
     },
     {
-      "title": "Carlsbad man charged with hate crime for alleged assault on Jewish man in Los Angeles",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU0hiZEhXdDZTMS1uMkF4VDIzbm1oSVhfYllCT0gzc0RYN3N0Q29ma2xMRmdYNDlQUFV6cnY2SHhKOVhFX0x0b19PcHVpNTFNQzQtMTliMC1naTVCbll5QmJndlZ3VFg5dVBWRk1jcDJTVzNVdzRVdElYYlh4ZEs3MGgwTlBiN2FsUzU2cGZHV2RldU1QYmREVHhQczNGRExwUkZxcEFySXJTV1ptaDViTTBlWkFBT2VtM2dPblB6MVZMQQ?oc=5",
-      "source": "10News.com",
-      "date": "2026-05-18T07:00:00.000Z"
-    },
-    {
       "title": "28-year-old arrested, charged with hate crime for alleged assault of Jewish man near L.A. synagogue",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSWt6MzlHVUEzaGo3clVreVdXWENRWmM1QXBiYmRMYVJqVzZwbE5kT3VBaGtoV1prdjNmV0hIS3dEX0RybVM5dFc3TlVGQ3BTY2Z1ZVVpMnZncTFQMWd6cDY1d0M4WUpNaEdkNXFRVU5jdTdvUW5tc3ZLYWM3MEJCaWw1SGZ2UHU0aTRBQ0UzTW56dm1NancyM00yRWtaUXgwTkZOWExpMzQzZXc4ajc5cE5nVWpRR0XSAbwBQVVfeXFMT2FnazEzd0tWbGVLMG9qQ3cwSE1DeFhaeFFOb04yWDFLd3B1eEtoN1VpS083QS1HWnEySFJfSGdLV05BWElhVjBjN1I3dUJ5c3BPcmZPQkxNVjNYRHRab0ZWOTEzNWl4ZmJ0MXEtQnBDWk1mclZIa0d6Wm1uY3ZkUjlnZkVvbzJuZTRWZ19sNDcwY2dOS2g3UktzODRQOWwxNjY3VWVINllKaktQWHpkanVab2VBNWl3M3VTT1c?oc=5",
       "source": "KTLA",
@@ -194,6 +188,12 @@
       "title": "California man faces 10 years in prison for allegedly assaulting Jewish man in Los Angeles in 2024",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNXltcXh5d25KbUFRNUZldlZmUHdyTHF2YWY3a2lwUkhFaUpkZ1JqaG9fdGRNNTlSUUtURi1PNDVxb1Awc0w4Z19pS1pkS1kxaEEyQ0JhclgwYkZJZE15dWtFT09DQmNTU1d6QU9hSXhyQnVlc1pKZHB3X0Qzdjc0TzRLWm1YZi1LNFZfZV9wcmFxSnJPejBya3ZrZzZBWGtXUVIzZFlHVGllbVo0ajgxVUdMS0hjb2c?oc=5",
       "source": "JNS",
+      "date": "2026-05-18T07:00:00.000Z"
+    },
+    {
+      "title": "Carlsbad man charged with hate crime for alleged assault on Jewish man in Los Angeles",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU0hiZEhXdDZTMS1uMkF4VDIzbm1oSVhfYllCT0gzc0RYN3N0Q29ma2xMRmdYNDlQUFV6cnY2SHhKOVhFX0x0b19PcHVpNTFNQzQtMTliMC1naTVCbll5QmJndlZ3VFg5dVBWRk1jcDJTVzNVdzRVdElYYlh4ZEs3MGgwTlBiN2FsUzU2cGZHV2RldU1QYmREVHhQczNGRExwUkZxcEFySXJTV1ptaDViTTBlWkFBT2VtM2dPblB6MVZMQQ?oc=5",
+      "source": "10News.com",
       "date": "2026-05-18T07:00:00.000Z"
     },
     {
