@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T17:33:17.423Z",
+  "generatedAt": "2026-12-21T21:21:50.124Z",
   "queries": [
     "antisemitism \"Los Angeles\" when:90d",
     "antisemitic incident Los Angeles when:180d",
@@ -59,6 +59,12 @@
       "date": "2026-10-17T07:00:00.000Z"
     },
     {
+      "title": "Los Angeles man allegedly planned “mass incident” at Jewish preschool, had Molotov cocktail materials",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOMTd2VEhxdThBNllveGJCVWtVQ2JYWDZoUnBCSi1aZkJYTHg5RFZoZ25ORnBmNnlFdGIxT3ByUHo3VFF0M2hRQlFiZGExZjVyQnhkcU9hVUFNeVZTaG0yYmRlOUxNazQ3WG5XQkc2cGZIZXNJQ19fUmJnWkxqclNjVVhYMHN5RWJQNWFNbWdnM1ZHcDhRUUdHXzV4RFdGQ0JWU2dyQjVMMnBtNUpuQ0VSbmpaTlM4eU1lRlpCT21MbHFQTTBEaDZqUVpucFI1UWNDLVhVcVdXUDluNThqNy1BT0R6eDJacUhEdmZWN05FWUF4V1BaaGpTRGxyMmgxT3JKVl9zSEZ4RkZlNzYyMW9fVUp6UUhiTlXSAZwCQVVfeXFMT3ZXOWJsMXNoeExPRnJ6ZkZIMHlPaUtndE1hSVBTRllXSDlsQjlETGNhM2otSnZ5NFVYSlNId0lRYTUtVEU0Z29TX2dPU3dlVjEyc1cxSjNYNmN3cjAtYzJVQm8xNEF0eEpRYm5sd180aFNPNkdWWl9pUkNjMnlDcnZPUmo2a2ZVdHRrcVVPRnI0M2poc2JzMFNKLTMzd05GSDlEaXF5U0p2cmRXMjdBQzNTVkJjcGNQX2ZTOFlWMVhyNm9XaVNQSUsyWHVWQks3UVgweXgwdENvc3FFOW5UZXBlSi1qcEI4NWl1eDB2b1RkSDBDcGc4am5oeTBDMzR1SGxScXBsaEttbUkyZVZWbDdBUF9SS0hJRVZqdTk?oc=5",
+      "source": "Cleveland Jewish News",
+      "date": "2026-10-17T07:00:00.000Z"
+    },
+    {
       "title": "Los Feliz Man Charged in Jewish Preschool Bomb Threat",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd0ptdjdGZmlIZVQ2SS1oY2ttTGJfNUtsY0JsZEZSUG54c1FpWHJISXN4QWk2MjVVa0VKQWFqMXgtTXR5Q1hMUjNQeGQzaDdla085WVdiTzM0TzNaY0xPczVQQ2hjaEJSVFY3SjItb3dQUENvcjNxVlVvTlRIOU04NW83eHpqZldTZUlkTGVjSnFkUVcyQTJ4ZFpuS0liZw?oc=5",
       "source": "Hoodline",
@@ -66,12 +72,6 @@
       "lat": 34.1063,
       "lng": -118.2942,
       "place": "Los Feliz"
-    },
-    {
-      "title": "Los Angeles man allegedly planned “mass incident” at Jewish preschool, had Molotov cocktail materials",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOMTd2VEhxdThBNllveGJCVWtVQ2JYWDZoUnBCSi1aZkJYTHg5RFZoZ25ORnBmNnlFdGIxT3ByUHo3VFF0M2hRQlFiZGExZjVyQnhkcU9hVUFNeVZTaG0yYmRlOUxNazQ3WG5XQkc2cGZIZXNJQ19fUmJnWkxqclNjVVhYMHN5RWJQNWFNbWdnM1ZHcDhRUUdHXzV4RFdGQ0JWU2dyQjVMMnBtNUpuQ0VSbmpaTlM4eU1lRlpCT21MbHFQTTBEaDZqUVpucFI1UWNDLVhVcVdXUDluNThqNy1BT0R6eDJacUhEdmZWN05FWUF4V1BaaGpTRGxyMmgxT3JKVl9zSEZ4RkZlNzYyMW9fVUp6UUhiTlXSAZwCQVVfeXFMT3ZXOWJsMXNoeExPRnJ6ZkZIMHlPaUtndE1hSVBTRllXSDlsQjlETGNhM2otSnZ5NFVYSlNId0lRYTUtVEU0Z29TX2dPU3dlVjEyc1cxSjNYNmN3cjAtYzJVQm8xNEF0eEpRYm5sd180aFNPNkdWWl9pUkNjMnlDcnZPUmo2a2ZVdHRrcVVPRnI0M2poc2JzMFNKLTMzd05GSDlEaXF5U0p2cmRXMjdBQzNTVkJjcGNQX2ZTOFlWMVhyNm9XaVNQSUsyWHVWQks3UVgweXgwdENvc3FFOW5UZXBlSi1qcEI4NWl1eDB2b1RkSDBDcGc4am5oeTBDMzR1SGxScXBsaEttbUkyZVZWbDdBUF9SS0hJRVZqdTk?oc=5",
-      "source": "Cleveland Jewish News",
-      "date": "2026-10-17T07:00:00.000Z"
     },
     {
       "title": "Law professors denounce UCLA chancellor, who attacked 9/11 symposium for promoting “terrorism” and “antisemitism”",
