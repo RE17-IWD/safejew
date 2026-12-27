@@ -10,7 +10,7 @@
 
 SafeJew is a community safety analytics platform built specifically for the Jewish community. It aggregates incident reports from multiple verified sources — the Anti-Defamation League, the FBI, local law enforcement, and direct community submissions — and presents them in a unified, searchable, mappable interface.
 
-The platform began in 2023 when co-founders Adrian Erlikhman and Michael Tarekegn, then high school students in Los Angeles, recognized that while antisemitic incidents were accelerating, the data infrastructure for tracking and responding to them was fragmented, outdated, and inaccessible to the people who needed it most.
+The platform began in 2023 when co-founders Adrian Erlikhman, Ryan Erlikhman, and Michael Tarekegn, then students in Los Angeles, recognized that while antisemitic incidents were accelerating, the data infrastructure for tracking and responding to them was fragmented, outdated, and inaccessible to the people who needed it most.
 
 SafeJew earned a $1,000 Teen Innovation Grant from JFEDLA (the Jewish Federation of Greater Los Angeles) and was distributed across JFEDLA's Greater LA network in partnership with the Community Security Initiative (CSI). Version 2 is a full rebuild — institutional-grade credibility, mobile-first design, and a dedicated campus module for university deployment through Hillel International.
 
