@@ -279,4 +279,4 @@ SafeJew was built with support from and in partnership with the following organi
 
 ---
 
-*SafeJew is an independent platform built by Adrian Erlikhman and Michael Tarekegn. It is not affiliated with or endorsed by any of the organizations listed above unless explicitly stated.*
+*SafeJew is an independent platform built by Adrian Erlikhman, Ryan Erlikhman, and Michael Tarekegn. It is not affiliated with or endorsed by any of the organizations listed above unless explicitly stated.*
