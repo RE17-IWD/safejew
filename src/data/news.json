@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T23:06:05.110Z",
+  "generatedAt": "2026-12-29T20:32:24.730Z",
   "queries": [
     "antisemitism \"Los Angeles\" when:90d",
     "antisemitic incident Los Angeles when:180d",
@@ -33,6 +33,12 @@
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLW9sZVdfQ2pwd2Y3YzY1WjlyMkxEd0dZYmlpbjVFVWdyY1BROVUxRWpZSDF6b3ZWeUJFbU1tQnNrMFhjc0lDN21tWmZ1UnNqd0RTdFlpY0QtMFA4Wml0Mi1jQTRVSzBVOGhBaHhPQW5UdmFrOXN1NndkOUt5RWE4N2tMc2FXRlBIYVcxaGZ5dmRrT2hneThkcU5Ld1VaX0lXS1c4M0NQNG1IVmFoWEFSQzlHTnlvZTlxM3lPa3Y0Rm1YcW9ISk5ld0RBQzZrcHhPVnozRDdHQ1E3VGVRQnFkQ21fNUNTUQ?oc=5",
       "source": "JNS",
       "date": "2026-12-09T08:00:00.000Z"
+    },
+    {
+      "title": "Weapons seized after threats to attack Jewish community in Los Angeles area",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVE5HV0hzMEdqR1dLQ25iVl9uTXZUMmx4UmZibGREbXJRUGQ1N0w0d1dzUGdfbkwzTXlraHZGYUFiX2gtbWJkYXBUSEJPcE9ROFpFM3ZNcWtWVm03WGZKTFNVTGVXSVYxMjliaTBEejliMHk2dnFYRlhUb1Jvb0RuRXoxMWxrLU5sZUhIcWU5Qno4RjZaeEZJYW1UVVJLZVJyS0psUGRCTDIzSU42N1RmcXItcnc?oc=5",
+      "source": "BNO News",
+      "date": "2026-12-02T08:00:00.000Z"
     },
     {
       "title": "Los Angeles Rams receiver Puka Nacua suspended 3 games by NFL for conduct violations amid antisemitism, assault allegations",
